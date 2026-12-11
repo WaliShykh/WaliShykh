@@ -61,7 +61,31 @@ AI · RAG · automation
 
 > A few things I've built.
 
-### `01` EquireSystems
+### `01` [Headwind](https://github.com/WaliShykh/Headwind)
+
+**Weather-Aware Truck Routing**
+
+Public · Dec 2026
+
+Compares three truck routes, checks the forecast wind, rain and snow at each checkpoint for the time the truck will reach it, and recommends the safest route. Includes a 0–48 h forecast heatmap.
+
+`Django` `DRF` `React` `TypeScript` `MapLibre GL` `Docker`
+
+---
+
+### `02` [Ajaia Docs](https://github.com/WaliShykh/ajaia-docs)
+
+**Collaborative Document Editor**
+
+Public · [Live demo](https://ajaia-docs-one-iota.vercel.app)
+
+Rich-text editor with role-based sharing, .docx/.md import, autosave and version-checked saves, so one person's save can't silently overwrite another's.
+
+`Next.js` `TypeScript` `Tiptap` `PostgreSQL`
+
+---
+
+### `03` EquireSystems
 
 **HR & Case Management Platform**
 
@@ -73,11 +97,11 @@ Real-world HR and case-management software built around business workflows.
 
 ---
 
-### `02` Castify
+### `04` [Castify](https://github.com/WaliShykh/castifyAdmin)
 
 **Real-Time Full-Stack Application**
 
-Public
+Admin app public · [Live demo](https://castify-admin-lake.vercel.app)
 
 Authentication, real-time communication and a modern React application backed by Node.js.
 
@@ -85,11 +109,11 @@ Authentication, real-time communication and a modern React application backed by
 
 ---
 
-### `03` HistoryTutor
+### `05` HistoryTutor
 
 **AI / RAG Learning Assistant**
 
-Public
+Private
 
 Document-based AI application for interacting with educational material through retrieval-augmented generation.
 
@@ -97,7 +121,7 @@ Document-based AI application for interacting with educational material through 
 
 ---
 
-### `04` LGU SmartWalk
+### `06` LGU SmartWalk
 
 **IoT + Mobile Energy System**
 
@@ -109,7 +133,7 @@ Footstep-energy harvesting prototype connected to a React Native mobile applicat
 
 ---
 
-### `05` n8n Chatbot SaaS
+### `07` n8n Chatbot SaaS
 
 **Conversational Automation**
 
@@ -125,7 +149,7 @@ Multi-platform conversational workflows connecting WhatsApp, Instagram and Messe
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,nodejs,express,nestjs,postgres,mongodb,prisma,docker,git,github&perline=7" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,nodejs,express,nestjs,python,django,postgres,mongodb,prisma,docker,git,github&perline=8" />
 
 <br><br>
 
@@ -133,7 +157,7 @@ Multi-platform conversational workflows connecting WhatsApp, Instagram and Messe
 
 <br>
 
-`React` · `TypeScript` · `Node.js` · `NestJS` · `PostgreSQL` · `MongoDB`
+`React` · `TypeScript` · `Node.js` · `NestJS` · `Python` · `Django` · `PostgreSQL` · `MongoDB`
 
 <br><br>
 
@@ -141,7 +165,7 @@ Multi-platform conversational workflows connecting WhatsApp, Instagram and Messe
 
 <br>
 
-`Python` · `Redis` · `Kubernetes` · `AWS` · `Terraform` · `PyTorch` · `Vitest`
+`Redis` · `Kubernetes` · `AWS` · `Terraform` · `PyTorch` · `Vitest`
 
 </div>
 
@@ -154,7 +178,7 @@ frontend
     React · Next.js · TypeScript
 
 backend
-    Node.js · Express · NestJS · REST APIs
+    Node.js · Express · NestJS · Django · REST APIs
 
 data
     PostgreSQL · MongoDB · Prisma
@@ -172,7 +196,8 @@ interests
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WaliShykh&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E&langs_count=6" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=WaliShykh&theme=github-dark-blue&hide_border=true&background=0D1117" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WaliShykh&theme=github_dark" height="165"/>
 
 </div>
 
